@@ -11,7 +11,7 @@ when to use what:
 - SSR - ecommerce page
 - SSG - blog - static or does not update often "headless CMS", renders once on build time?
 - CSR - just text from source code(?) - no, that is still SSG, its e.g `useEffect()`.
-- SWR - server side fetching - works nice with SSG
+- SWR - client side fetching - works nice with SSG
 - ISR - incremental static regeneration - SSG but rebuild periodically
 
 ## Routing
