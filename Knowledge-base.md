@@ -60,3 +60,4 @@ Query
 - getStaticParams instead of ...Paths
 - "use-client"
 - next useRouter.refresh
+- [do not upgrade yet](https://github.com/t3-oss/create-t3-app/blob/362e9fbd737bad8168b564dcdaf6a2cd2d70b1db/www/src/pages/en/faq.md#why-are-we-using-pages-and-not-app-from-nextjs-13).
