@@ -54,3 +54,9 @@ Query
 # CMS
 - CMS - frontend + content coupled, like Wordpress.
 - headless CMS, just content stored somewhere, behind an API that you can use on multiple clients.
+
+# [Next 13](https://youtu.be/__mSgDEOyv8?t=402)
+- api/ instead of pages/
+- getStaticParams instead of ...Paths
+- "use-client"
+- next useRouter.refresh
