@@ -23,11 +23,20 @@
 
 when to use what:
 [good demos](https://theodorusclarence.com/blog/nextjs-fetch-method)
-- SSR - ecommerce page
+- SSR - ~ecommerce page~ - only reason to use is SEO, prefer SSG + client side fetching for speed.
 - SSG - blog - static or does not update often "headless CMS", renders once on build time?
 - CSR - just text from source code(?) - no, that is still SSG, its e.g `useEffect()`.
-- SWR - client side fetching - works nice with SSG
+- SWR - client side fetching - works nice with SSG. Does not use caching though.
 - ISR - incremental static regeneration - SSG but rebuild periodically, for nextJS: on nav, get pre-rendered, start render for next person.
+
+## SWR and react query
+SWR
+- can cache.
+-
+ 
+Query
+- can cache
+- [nice](https://youtu.be/8JdGeV21ZNA?t=329) for handling succes, load, error state for mutation syncing with client and server.
 
 ## Routing
 - `pages/api/x` are used by clients [docs](https://nextjs.org/docs/api-routes/introduction).
