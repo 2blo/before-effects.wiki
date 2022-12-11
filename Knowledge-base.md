@@ -1,6 +1,6 @@
 # NextJs
 ## [Rendering](https://nextjs.org/learn/foundations/how-nextjs-works/rendering)
-- fetch data with `useEffect()` --> client side render: [learn Nextjs](https://nextjs.org/learn/foundations/how-nextjs-works/rendering)
+- fetch data with `useEffect()` --> client side render: [learn Nextjs](https://nextjs.org/learn/foundations/how-nextjs-works/rendering) (but use Tanstack query).
 - "Every page is prerendered by default"
 - SSR: generate html for EACH request
 - hydration: attach event handlers to buttons
