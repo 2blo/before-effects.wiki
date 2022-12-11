@@ -41,6 +41,7 @@ Query
 ## Routing
 - `pages/api/x` are used by clients [docs](https://nextjs.org/docs/api-routes/introduction).
 - `pages/server/x` are used by middleware etc: [docs](https://nextjs.org/docs/api-reference/next/server).
+- tRPC has nothing do do with routing, it just lets your client query the backend API in a type safe way. You still route with nextjs using `pages/your_page.tsx` and `Link` components: [t3 trpc docs](https://create.t3.gg/en/usage/trpc#comparison-to-a-nextjs-api-endpoint).
 
 ## Props
 - `getStaticProps` on a fixed path will use SSG, generated on build
