@@ -1,3 +1,11 @@
+# Editor settings:
+Autocomplete tailwind anywhere - add to `settings.json`:
+```json
+  "tailwindCSS.experimental.classRegex": [
+    "\"([^\"]*)" // "..."
+  ]
+```
+
 # NextJs
 ## [Rendering](https://nextjs.org/learn/foundations/how-nextjs-works/rendering)
 - fetch data with `useEffect()` --> client side render: [learn Nextjs](https://nextjs.org/learn/foundations/how-nextjs-works/rendering) (but use Tanstack query).
