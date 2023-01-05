@@ -9,7 +9,7 @@ Change commit author (note that there is both an author tag and the author line 
 ```bash
 git commit --amend --author="2blo <2blo.dev@gmail.com>"
 ```
-The PR will persist the old author, delete the PR, or `rebase -i` drop the commit and `push --force`
+The PR will persist the old author, delete the PR (haven't found a way yet), or `rebase -i` drop the commit and `push --force`. Note that the previous author will still appear in `insights --> pulse`, for up to 1 month (?).
 
 # Editor settings:
 Autocomplete tailwind anywhere - add to vscode `settings.json`:
