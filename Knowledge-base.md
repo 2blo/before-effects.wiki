@@ -1,8 +1,15 @@
 # Git
+Set repo-level user:
+```bash
+git config user.name "2blo"
+git config user.email 2blo.dev@gmail.com
+```
+
 Change commit author (note that there is both an author tag and the author line in the commit description)
 ```bash
 git commit --amend --author="2blo <2blo.dev@gmail.com>"
 ```
+The PR will persist the old author, delete the PR, or `rebase -i` drop the commit and `push --force`
 
 # Editor settings:
 Autocomplete tailwind anywhere - add to vscode `settings.json`:
