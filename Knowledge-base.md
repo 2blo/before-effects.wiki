@@ -1,11 +1,11 @@
 # Git
-Change commit author
+Change commit author (note that there is both an author tag and the author line in the commit description)
 ```bash
-git commit --amend --author="2blo <2blo.dev@gmail.com>" --no-edit
+git commit --amend --author="2blo <2blo.dev@gmail.com>"
 ```
 
 # Editor settings:
-Autocomplete tailwind anywhere - add to `settings.json`:
+Autocomplete tailwind anywhere - add to vscode `settings.json`:
 ```json
   "tailwindCSS.experimental.classRegex": [
     "\"([^\"]*)" // "..."
