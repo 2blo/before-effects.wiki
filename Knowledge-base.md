@@ -1,3 +1,9 @@
+# Git
+Change commit author
+```bash
+git commit --amend --author="2blo <2blo.dev@gmail.com>" --no-edit
+```
+
 # Editor settings:
 Autocomplete tailwind anywhere - add to `settings.json`:
 ```json
